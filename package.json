@@ -49,24 +49,24 @@
     "@johncarroll/eligibility-rules": "file:./vendor/eligibility-rules",
     "@johncarroll/suggest-core": "^0.1.0",
     "@johncarroll/suggest-react": "^0.1.0",
-    "@sentry/node": "^11.15.0",
+    "@sentry/node": "^11.19.0",
     "@sentry/react": "^11.19.0",
     "@supabase/supabase-js": "^2.119.2",
     "date-fns": "^4.4.0",
-    "lucide-react": "^1.76.0",
-    "posthog-js": "^1.453.0",
+    "lucide-react": "^1.81.0",
+    "posthog-js": "^1.455.4",
     "posthog-node": "^6.0.5",
     "react": "^19.3.1",
     "react-datepicker": "^9.1.0",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.6"
+    "react-router-dom": "^7.18.7"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@sentry/vite-plugin": "^11.15.0",
+    "@sentry/vite-plugin": "^11.19.0",
     "@tailwindcss/vite": "^4.3.5",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
     "eslint": "^10.15.0",
@@ -76,9 +76,9 @@
     "playwright": "^1.65.1",
     "tsx": "^4.23.15",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.73.0",
+    "typescript-eslint": "^8.74.0",
     "typescript7": "npm:typescript@^7.0.2",
-    "vite": "^8.3.8",
-    "vitest": "^5.1.1"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   }
 }
