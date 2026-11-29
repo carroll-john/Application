@@ -55,7 +55,7 @@
     "date-fns": "^4.4.0",
     "lucide-react": "^1.76.0",
     "posthog-js": "^1.453.0",
-    "posthog-node": "^5.74.0",
+    "posthog-node": "^6.0.5",
     "react": "^19.3.1",
     "react-datepicker": "^9.1.0",
     "react-dom": "^19.3.1",
