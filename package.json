@@ -9,8 +9,8 @@
     "dev": "vite",
     "sync-supabase-env": "node ./scripts/sync-supabase-env.mjs",
     "verify-resend": "node ./scripts/verify-resend.mjs",
-    "build:eligibility-rules": "tsc -p vendor/eligibility-rules/tsconfig.json",
-    "build": "npm run build:eligibility-rules && tsc -b && vite build",
+    "build:eligibility-rules": "node node_modules/typescript7/bin/tsc -p vendor/eligibility-rules/tsconfig.json",
+    "build": "npm run build:eligibility-rules && node node_modules/typescript7/bin/tsc -b && vite build",
     "lint": "eslint .",
     "context:check": "node --test ./scripts/contextLinkPolicy.test.mjs && node ./scripts/validate-context.mjs",
     "preview": "vite preview",
@@ -75,8 +75,9 @@
     "globals": "^17.14.0",
     "playwright": "^1.65.1",
     "tsx": "^4.23.15",
-    "typescript": "^7.0.2",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
     "typescript-eslint": "^8.73.0",
+    "typescript7": "npm:typescript@^7.0.2",
     "vite": "^8.3.8",
     "vitest": "^5.1.1"
   }

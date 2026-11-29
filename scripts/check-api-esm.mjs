@@ -43,7 +43,7 @@ function runTypeScriptCompile() {
   rmSync(outDir, { recursive: true, force: true });
   const result = spawnSync(
     process.execPath,
-    [resolve(repoRoot, "node_modules/typescript/lib/tsc.js"), "-p", tsconfigPath],
+    [resolve(repoRoot, "node_modules/typescript7/lib/tsc.js"), "-p", tsconfigPath],
     { cwd: repoRoot, stdio: "inherit" },
   );
   if (result.status !== 0) {
