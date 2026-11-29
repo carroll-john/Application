@@ -58,7 +58,3 @@ Linear is the source of active priorities.
    page-local brand tokens.
 8. A duplicated business rule must be declared as an intentional mirror in
    `docs/system-context.md` and protected by generation or a contract test.
-
-## Azure Boards Linking
-
-This repo mirrors to Azure Repos (`carrolljohn` org, `Application` project) on every push. When working a story from the Azure Boards backlog, include `AB#<work-item-id>` in the commit message or PR title/description (e.g. `Add transcript parser endpoint AB#20`). This auto-links the commit/PR to the corresponding work item on the board. Current backlog IDs run AB#11–AB#25 — check the board for the live mapping.
